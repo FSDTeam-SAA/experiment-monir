@@ -4,3 +4,8 @@ temp_interactive_push.bat
 .gitignore
 config.bat
 node_modules
+
+# local env files (secrets)
+.env
+.env.*
+!.env.example
